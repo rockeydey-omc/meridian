@@ -1,0 +1,63 @@
+# Common Git Commands for Project Workflow
+
+
+# for mac
+<!-- # python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && python main.py -->
+
+# for windows (cmd)
+<!-- # python -m venv venv && .\venv\Scripts\activate && python.exe -m pip install --upgrade pip && pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org pip-system-certs -r requirements.txt && python main.py -->
+
+python -m venv venv && call .\venv\Scripts\activate.bat \
+&& pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org pip-system-certs -r requirements.txt && python main.py
+
+
+# python.exe -m pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org pip-system-certs --upgrade pip 
+
+
+# Clone the repository
+git clone <repository-url>
+
+# Check status
+git status
+
+# Add all changes
+git add .
+
+# Commit changes
+git commit -m "Your commit message"
+
+# Push changes to current branch
+git push
+
+# Pull latest changes
+git pull
+
+# Create a new branch
+git checkout -b feature/your-feature-name
+
+# Switch to an existing branch
+git checkout feature/rockey-01
+
+# Merge a branch into current branch
+git merge branch-name
+
+# View commit history
+git log --oneline --graph --all
+
+# Stash changes
+git stash
+
+# Apply stashed changes
+git stash pop
+
+# Delete a branch
+git branch -d branch-name
+
+# Show remote repositories
+git remote -v
+
+# Fetch all branches
+git fetch --all
+
+# Rebase current branch onto another
+git rebase branch-name
